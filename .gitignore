@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+.pytest_cache/
+.coverage
+htmlcov/
+*.log
+*.tmp
+/dist/
+/build/
+
+# Local application data and user documents
+data/
+uploads/
+*.db
+*.sqlite
+*.sqlite3
+*.pdf
+*.xlsx
+*.bak
+!sample_data/*.pdf
+
+# Local archives and generated benchmark workbooks
+/frontend.zip
+
+# Local configuration and editor files
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# OS files
+Thumbs.db
+.DS_Store

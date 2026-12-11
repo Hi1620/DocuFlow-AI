@@ -1,0 +1,194 @@
+{
+  "_notice": "Real outputs from local Ollama runs against fictional sample PDFs. A mismatch is not a successful field extraction.",
+  "model": "qwen2.5:1.5b",
+  "endpoint": "http://127.0.0.1:11434/api/chat",
+  "documents": {
+    "po_01_standard.pdf": {
+      "status": "matched",
+      "duration_seconds": 28.46,
+      "actual": {
+        "purchase_order_number": "GF-PO-1001",
+        "purchase_order_date": "2026-04-12",
+        "buyer_customer_name": "Northstar Outfitters",
+        "supplier_name": "Alder and Pine Export Ltd",
+        "currency": "EUR",
+        "delivery_date": "2026-05-10",
+        "delivery_address": "18 Harbour Lane, Bristol BS1 4AA, United Kingdom",
+        "payment_terms": "Net 30 days",
+        "line_items": [
+          {
+            "item_number": "10",
+            "product_name": "Linen table runner, natural, 180 cm",
+            "quantity": 120.0,
+            "unit_of_measurement": "pcs",
+            "unit_price": 8.5,
+            "line_amount": 1020.0
+          },
+          {
+            "item_number": "20",
+            "product_name": "Cotton cushion cover, navy, 45 x 45 cm",
+            "quantity": 80.0,
+            "unit_of_measurement": "pcs",
+            "unit_price": 6.25,
+            "line_amount": 500.0
+          }
+        ],
+        "subtotal": 1520.0,
+        "discount": 20.0,
+        "tax": 300.0,
+        "shipping_charges": 45.0,
+        "grand_total": 1845.0
+      },
+      "date_review_flags": [],
+      "mismatches": []
+    },
+    "po_02_alternate_layout.pdf": {
+      "status": "matched",
+      "duration_seconds": 16.04,
+      "actual": {
+        "purchase_order_number": "BW-8002",
+        "purchase_order_date": "2026-09-03",
+        "buyer_customer_name": "Bluewater Home Goods",
+        "supplier_name": "Meridian Components",
+        "currency": "GBP",
+        "delivery_date": "2026-09-12",
+        "delivery_address": "4 Mill Yard, Leeds LS1 2AB, United Kingdom",
+        "payment_terms": "Payment due 14 days after invoice",
+        "line_items": [
+          {
+            "item_number": "A1",
+            "product_name": "Brass cabinet knob - brushed finish",
+            "quantity": 240.0,
+            "unit_of_measurement": "pieces",
+            "unit_price": 2.4,
+            "line_amount": 576.0
+          },
+          {
+            "item_number": "B7",
+            "product_name": "Hinge set, concealed, soft-close",
+            "quantity": 120.0,
+            "unit_of_measurement": "sets",
+            "unit_price": 4.1,
+            "line_amount": 492.0
+          }
+        ],
+        "subtotal": 1068.0,
+        "discount": null,
+        "tax": null,
+        "shipping_charges": null,
+        "grand_total": 1068.0
+      },
+      "date_review_flags": [],
+      "mismatches": []
+    },
+    "po_03_missing_information.pdf": {
+      "status": "matched",
+      "duration_seconds": 11.08,
+      "actual": {
+        "purchase_order_number": "PC-4310",
+        "purchase_order_date": "2026-10-10",
+        "buyer_customer_name": null,
+        "supplier_name": "Pinecone Packaging Co.",
+        "currency": "EUR",
+        "delivery_date": null,
+        "delivery_address": "22 Orchard Road, Cork T12 XY44, Ireland",
+        "payment_terms": null,
+        "line_items": [
+          {
+            "item_number": "1",
+            "product_name": "Recycled shipping carton, medium",
+            "quantity": 500.0,
+            "unit_of_measurement": "pcs",
+            "unit_price": 0.66,
+            "line_amount": 330.0
+          }
+        ],
+        "subtotal": null,
+        "discount": null,
+        "tax": null,
+        "shipping_charges": null,
+        "grand_total": 330.0
+      },
+      "date_review_flags": [],
+      "mismatches": []
+    },
+    "po_04_incorrect_total.pdf": {
+      "status": "matched",
+      "duration_seconds": 18.09,
+      "actual": {
+        "purchase_order_number": "IT-5090",
+        "purchase_order_date": "2026-11-04",
+        "buyer_customer_name": "Maple Street Retail",
+        "supplier_name": "Juniper Works",
+        "currency": "GBP",
+        "delivery_date": "2026-11-20",
+        "delivery_address": "9 Foundry Walk, York YO1 7AA, United Kingdom",
+        "payment_terms": "Net 15",
+        "line_items": [
+          {
+            "item_number": "01",
+            "product_name": "Oak shelf bracket, black",
+            "quantity": 10.0,
+            "unit_of_measurement": "pairs",
+            "unit_price": 9.0,
+            "line_amount": 90.0
+          },
+          {
+            "item_number": "02",
+            "product_name": "Wall anchor kit, masonry",
+            "quantity": 4.0,
+            "unit_of_measurement": "kits",
+            "unit_price": 15.0,
+            "line_amount": 60.0
+          }
+        ],
+        "subtotal": 150.0,
+        "discount": 0.0,
+        "tax": 15.0,
+        "shipping_charges": 5.0,
+        "grand_total": 199.0
+      },
+      "date_review_flags": [],
+      "mismatches": []
+    },
+    "po_05_export_usd.pdf": {
+      "status": "matched",
+      "duration_seconds": 19.51,
+      "actual": {
+        "purchase_order_number": "CH-7201",
+        "purchase_order_date": "2026-11-18",
+        "buyer_customer_name": "Cedar Ridge Retail",
+        "supplier_name": "Delta Harbor Exporters",
+        "currency": "USD",
+        "delivery_date": "2026-12-12",
+        "delivery_address": "70 Pine Avenue, Newark, NJ 07102, USA",
+        "payment_terms": "Wire transfer before dispatch",
+        "line_items": [
+          {
+            "item_number": "TOTE-25",
+            "product_name": "Handwoven cotton market tote bags, natural",
+            "quantity": 250.0,
+            "unit_of_measurement": "pcs",
+            "unit_price": 3.2,
+            "line_amount": 800.0
+          },
+          {
+            "item_number": "MUG-12",
+            "product_name": "Ceramic mugs, ocean glaze, 12 oz",
+            "quantity": 100.0,
+            "unit_of_measurement": "pcs",
+            "unit_price": 4.5,
+            "line_amount": 450.0
+          }
+        ],
+        "subtotal": 1250.0,
+        "discount": null,
+        "tax": null,
+        "shipping_charges": 85.0,
+        "grand_total": 1335.0
+      },
+      "date_review_flags": [],
+      "mismatches": []
+    }
+  }
+}
